@@ -38,25 +38,27 @@ I am passionate about automation, troubleshooting, continuous learning, and buil
 
 ### ☁️ Cloud & Infrastructure
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=aws,terraform](https://skillicons.dev/icons?i=aws,terraform)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=aws,terraform" />
+</p>
 
 AWS EC2, S3, IAM, VPC, Terraform
 
+
 ### ⚙️ DevOps & CI/CD
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,gitlab,jenkins](https://skillicons.dev/icons?i=git,github,gitlab,jenkins)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,jenkins" />
+</p>
 
 GitLab CI/CD, GitHub Actions, Jenkins, Git
 
+
 ### 🐳 Containers & Orchestration
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=docker,kubernetes](https://skillicons.dev/icons?i=docker,kubernetes)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes" />
+</p>
 
 Docker, Docker Compose, Kubernetes, Helm, OpenLens
 
@@ -85,17 +87,17 @@ Docker, Docker Compose, Kubernetes, Helm, OpenLens
 
 ### 🐧 Operating Systems & Scripting
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=linux,bash,python](https://skillicons.dev/icons?i=linux,bash,python)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,bash,python" />
+</p>
 
 Linux, Ubuntu, Shell Scripting, Python
 
 ### 💻 Development Background
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=javascript,typescript,react,nodejs,express,mongodb,mysql,redis](https://skillicons.dev/icons?i=javascript,typescript,react,nodejs,express,mongodb,mysql,redis)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=javascript,typescript,react,nodejs,express,mongodb,mysql,redis" />
+</p>
 
 JavaScript, React.js, Node.js, Express.js, MongoDB, MySQL, Redis
 
@@ -128,17 +130,35 @@ I am building and maintaining hands-on projects focused on cloud infrastructure,
 
 ## 🤝 Connect With Me
 
-\<p align="left">   \<a href="[https://www.linkedin.com/in/nerkar-bhushan-bapurao/](https://www.linkedin.com/in/nerkar-bhushan-bapurao/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="mailto\:nerkarbhushan.b\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail)" />   \</a>   \<a href="[https://github.com/nerkarbhushan](https://github.com/nerkarbhushan)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" />   \</a> \</p>
+<p align="left">
+  <a href="https://www.linkedin.com/in/nerkar-bhushan-bapurao/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+
+  <a href="mailto:nerkarbhushan.b@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
+  </a>
+
+  <a href="https://github.com/nerkarbhushan">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
 ---
 
 ## 📈 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=nerkarbhushan&show_icons=true&theme=dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=nerkarbhushan\&show_icons=true\&theme=dark\&hide_border=true)" alt="GitHub Statistics" /> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=nerkarbhushan&show_icons=true&theme=tokyonight&hide_border=true" width="495" alt="GitHub Stats" />
+</p>
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=nerkarbhushan&layout=compact&theme=dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=nerkarbhushan\&layout=compact\&theme=dark\&hide_border=true)" alt="Most Used Languages" /> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nerkarbhushan&layout=compact&theme=dark&hide_border=true" alt="Most Used Languages" />
+</p>
 
-\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=nerkarbhushan&theme=dark&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=nerkarbhushan\&theme=dark\&hide_border=true)" alt="GitHub Contribution Streak" /> \</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nerkarbhushan&theme=dark&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
 
 ---
 
